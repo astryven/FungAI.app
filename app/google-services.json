@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "268243011731",
+    "project_id": "fungai-app-e908b",
+    "storage_bucket": "fungai-app-e908b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268243011731:android:24f5d34245e217325aa566",
+        "android_client_info": {
+          "package_name": "com.example.fungai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_k2wbFETKHwrbkIMAm-SyW0KM5oBM6p4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268243011731:android:d5e00ea9c4fac0ad5aa566",
+        "android_client_info": {
+          "package_name": "com.fungai.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_k2wbFETKHwrbkIMAm-SyW0KM5oBM6p4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
